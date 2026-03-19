@@ -1,0 +1,22 @@
+{
+    "Addresses": [
+        {
+            "AllocationId": "eipalloc-04766b93ca4d56ab4",
+            "AssociationId": "eipassoc-00cf8d7fc0fd4989c",
+            "Domain": "vpc",
+            "NetworkInterfaceId": "eni-0e0a68cc9bfd48be7",
+            "NetworkInterfaceOwnerId": "741429964627",
+            "PrivateIpAddress": "10.0.1.118",
+            "PublicIpv4Pool": "amazon",
+            "NetworkBorderGroup": "us-east-1",
+            "PublicIp": "34.205.249.245"
+        },
+        {
+            "AllocationId": "eipalloc-0a7dff5cee78106b0",
+            "Domain": "vpc",
+            "PublicIpv4Pool": "amazon",
+            "NetworkBorderGroup": "us-east-1",
+            "PublicIp": "35.170.212.227"
+        }
+    ]
+}
