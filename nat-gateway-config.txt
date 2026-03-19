@@ -1,0 +1,26 @@
+{
+    "NatGateways": [
+        {
+            "CreateTime": "2026-03-19T14:13:56+00:00",
+            "NatGatewayAddresses": [
+                {
+                    "AllocationId": "eipalloc-04766b93ca4d56ab4",
+                    "NetworkInterfaceId": "eni-0e0a68cc9bfd48be7",
+                    "PrivateIp": "10.0.1.118",
+                    "PublicIp": "34.205.249.245",
+                    "AssociationId": "eipassoc-00cf8d7fc0fd4989c",
+                    "IsPrimary": true,
+                    "Status": "succeeded"
+                }
+            ],
+            "NatGatewayId": "nat-010df6e754e338633",
+            "State": "available",
+            "SubnetId": "subnet-0b5874925a1cfd045",
+            "VpcId": "vpc-03a761ce839b65efa",
+            "Tags": [],
+            "ConnectivityType": "public",
+            "AvailabilityMode": "zonal",
+            "AttachedAppliances": []
+        }
+    ]
+}
